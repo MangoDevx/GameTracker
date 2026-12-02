@@ -2,11 +2,15 @@
 GameTracker is a fairly lightweight application which will show you how many hours you play your games or use applications for and display them in charted data.
 The project was built with cross-platform capabilities, but it is untested. If you'd like to try to compile it for cross-platform let me know!
 
+![dashboard](Images/Dashboard.png "Web dashboard")
+
+*The web dashboard, shown with sample data.*
+
 ## Features 
 |Features           | Description                                      |TODO                           |
 |-------------------|--------------------------------------------------|-------------------------------|
 |Auto Detect        |Automatically detects most Steam games            |Add more automatic game support|
-|Modern Webpage     |Modern webpage to display the data for you        |                               |
+|Web Dashboard      |Summary tiles, ranked hours chart, share-of-time donut and a full table of every app, refreshed every minute|                               |
 |Friendly Menu      |Easy & straightforward to use console based UI    |Complete CT impl               |
 |Whitelist          |Easily add applications that are not auto-detected|                               |
 |Blacklist          |Easily block applications from being auto-detected|                               |
@@ -18,8 +22,6 @@ I'd like to take this project in the direction of a GUI rather than console base
 ![main-menu](https://github.com/MangoDevx/GameTracker/blob/master/Images/MainMenu.png?raw=true, "Main Menu")
 
 ![list-menu](https://github.com/MangoDevx/GameTracker/blob/master/Images/ProcessMenu.png?raw=true, "List Menu")
-
-![web-view](https://github.com/MangoDevx/GameTracker/blob/master/Images/WebView.png?raw=true, "Web View")
 
 ![social-card](https://github.com/MangoDevx/GameTracker/blob/master/Images/GameTrackerSocialCard.png?raw=true, "Social Card")
 
@@ -34,4 +36,5 @@ I'd like to take this project in the direction of a GUI rather than console base
     - (WIP) You can also find the release in the Releases button of Github
 
 ## Credits
-The menu was created with [Spectre.Console](https://github.com/spectreconsole/spectre.console)
+- The menu was created with [Spectre.Console](https://github.com/spectreconsole/spectre.console)
+- The dashboard is built with [React](https://react.dev) and [Chart.js](https://www.chartjs.org)
